@@ -1,0 +1,11 @@
+{% assign me = site.author.name %}
+<div class="paper-list">
+{% for paper in site.data.papers %}
+  <p class="paper">
+    <strong>{% if paper.url %}<a href="{{ paper.url }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</strong><br>
+    {% for author in paper.authors %}{% assign plain = author | remove: "*" | strip %}{% if forloop.last and forloop.length > 1 %}{% if forloop.length > 2 %},{% endif %} and {% elsif forloop.first == false %}, {% endif %}{% if plain == me %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% endfor %}<br>
+    {% for venue in paper.venues %}<em>{{ venue.name }}</em>, {% if venue.host %}{{ venue.host }}&nbsp;{% endif %}{{ venue.year }}.{% unless forloop.last %}<br>
+    {% endunless %}{% endfor %}{% if paper.note %} <strong>{{ paper.note }}</strong>{% endif %}{% for link in paper.links %} [<a href="{{ link.url }}">{{ link.label }}</a>]{% endfor %}
+  </p>
+{% endfor %}
+</div>

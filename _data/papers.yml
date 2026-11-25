@@ -1,0 +1,63 @@
+- title: "Provably Efficient Concave Utility Reinforcement Learning with Linear Function Approximation"
+  url: https://maxqslin.github.io/
+  authors:
+    - Max Qiushi Lin
+    - Ahmed Magd
+    - Sharan Vaswani
+  venues:
+    - name: Preprint
+      year: 2026
+
+- title: "Last-Iterate Convergence for Constrained MDPs: From Dual Descent to Primal-Dual"
+  url: https://arxiv.org/abs/2610.39524
+  authors:
+    - Michael Lu
+    - Max Qiushi Lin
+    - Mo Chen
+    - Sharan Vaswani
+  venues:
+    - name: Preprint
+      year: 2026
+
+- title: "Augmented Lagrangian Method for Last-Iterate Convergence for Constrained MDPs"
+  url: https://arxiv.org/abs/2605.11694
+  authors:
+    - Michael Lu
+    - Max Qiushi Lin
+    - Mo Chen
+    - Sharan Vaswani
+  venues:
+    - name: NeurIPS
+      year: 2026
+
+- title: "Optimistic Actor-Critic with Parametric Policies for Linear Markov Decision Processes"
+  url: https://arxiv.org/abs/2603.28595
+  authors:
+    - Max Qiushi Lin
+    - Reza Asad
+    - Kevin Tan
+    - Haque Ishfaq
+    - Csaba Szepesvári
+    - Sharan Vaswani
+  venues:
+    - name: Aligning Reinforcement Learning Experimentalists and Theorists Workshop
+      host: NeurIPS
+      year: 2025
+    - name: AISTATS
+      year: 2026
+
+- title: "Rethinking the Global Convergence of Softmax Policy Gradient with Linear Function Approximation: The Case of Multi-Armed Bandits"
+  url: https://arxiv.org/abs/2505.03155
+  authors:
+    - Max Qiushi Lin
+    - Jincheng Mei
+    - Matin Aghaei
+    - Michael Lu
+    - Bo Dai
+    - Alekh Agarwal
+    - Dale Schuurmans
+    - Csaba Szepesvári
+    - Sharan Vaswani
+  venues:
+    - name: Preprint
+      year: 2025

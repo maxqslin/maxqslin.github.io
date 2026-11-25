@@ -1,0 +1,134 @@
+:root {
+  --global-base-color        : #666;
+  --global-bg-color          : #fffef7;
+  --global-footer-bg-color   : #fffef7;
+  --global-border-color      : #e0e0e0;
+  --global-dark-border-color : #cccccc;
+  --global-link-color        : #2e4f6b;
+  --global-link-color-hover  : #1e3a52;
+  --global-link-color-visited: #4a5568;
+  --global-masthead-link-color       : #000000;
+  --global-masthead-link-color-hover : #666666;
+  --global-text-color        : #000000;
+  --global-text-color-light  : #666666;
+}
+
+a,
+a:hover,
+a:visited,
+a:active,
+a:focus {
+  text-decoration: none !important;
+}
+
+.page__content a,
+.archive a {
+  border-bottom: 1px solid transparent;
+  transition: border-bottom-color 0.2s ease;
+
+  &:hover {
+    border-bottom-color: var(--global-link-color);
+  }
+}
+
+#main {
+  padding-left: 2em;
+  padding-right: 2em;
+}
+
+@media (min-width: 57.8125em) {
+  .page {
+    padding-right: 5.9659%;
+  }
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1279px) {
+  .page,
+  .archive {
+    padding-left: 9.5%;
+  }
+  .page {
+    padding-right: 4%;
+  }
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1344px) {
+  .sidebar {
+    width: 205px;
+  }
+}
+
+.page__footer footer {
+  padding: 0 2em 1em;
+}
+
+$title-font-size: 1.25em;
+
+h2,
+.page__content h2 {
+  font-size: $title-font-size;
+  font-weight: bold;
+  color: var(--global-text-color);
+}
+
+.page__content > h2:first-child {
+  margin-top: 0;
+}
+
+.masthead__menu-item--lg {
+  font-size: $title-font-size;
+}
+
+.masthead__menu-item--lg a,
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  border-bottom: none;
+  font-family: $sans-serif;
+  font-weight: bold;
+  color: var(--global-text-color);
+}
+
+.sidebar .author__name {
+  font-family: $sans-serif;
+  font-size: $title-font-size;
+  font-weight: bold;
+  color: var(--global-text-color);
+}
+
+.greedy-nav a {
+  color: #333333;
+  font-weight: 650;
+}
+
+.sidebar p,
+.sidebar li,
+.author__bio {
+  color: var(--global-text-color-light);
+}
+
+.page__content p,
+.page__content li,
+.page__content dl {
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 1.5em 0 0.5em;
+  line-height: 1.3;
+}
+
+.author__content {
+  line-height: 1.4;
+}
+
+.author__avatar img {
+  max-width: 200px;
+  max-height: 250px;
+  border-radius: 0;
+}
+
+.page__footer {
+  position: absolute;
+  bottom: 0;
+}
