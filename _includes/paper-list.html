@@ -1,0 +1,19 @@
+<div class="paper-list">
+{% for paper in site.data.papers %}
+  {% assign authors = "" | split: "" %}
+  {% for author in paper.authors %}
+    {% assign name = author | remove: "*" | strip %}
+    {% capture label %}{% if name == site.author.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% endcapture %}
+    {% assign authors = authors | push: label %}
+  {% endfor %}
+  <p class="paper">
+    <strong>{% if paper.url %}<a href="{{ paper.url }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</strong><br>
+    {{ authors | array_to_sentence_string }}<br>
+    {% for venue in paper.venues %}
+      <em>{{ venue.name }}</em>, {% if venue.host %}{{ venue.host }}&nbsp;{% endif %}{{ venue.year }}.{% unless forloop.last %}<br>{% endunless %}
+    {% endfor %}
+    {% if paper.note %}<strong>{{ paper.note }}</strong>{% endif %}
+    {% for link in paper.links %} [<a href="{{ link.url }}">{{ link.label }}</a>]{% endfor %}
+  </p>
+{% endfor %}
+</div>

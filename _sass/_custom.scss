@@ -1,0 +1,81 @@
+:root {
+  --global-bg-color: #fffef7;
+  --global-footer-bg-color: var(--global-bg-color);
+  --global-text-color: #000;
+  --global-text-color-light: #666;
+  --global-link-color: #2e4f6b;
+  --global-masthead-link-color: #333;
+  --global-masthead-link-color-hover: var(--global-text-color-light);
+  --global-border-color: #e0e0e0;
+  --global-dark-border-color: #ccc;
+}
+
+.masthead__menu-item--lg,
+.sidebar .author__name {
+  font-size: $type-size-4;
+}
+
+.greedy-nav a { font-weight: 650; }
+
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  border-bottom: none;
+}
+
+#main {
+  padding-inline: 2em;
+}
+
+@include breakpoint($large) {
+  .page { padding-right: 5.9659%; }
+}
+
+@media (min-width: 1024px) and (max-width: 1344px) {
+  .sidebar { width: 205px; }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .page { padding-left: 9.5%; padding-right: 4%; }
+}
+
+.author__avatar img {
+  max-width: 200px;
+  border-radius: 0;
+}
+
+.author__content { line-height: 1.4; }
+
+.sidebar p,
+.sidebar li {
+  color: var(--global-text-color-light);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 1.5em;
+  line-height: 1.3;
+}
+
+.page__content {
+  > h2:first-child { margin-top: 0; }
+  p, li, dl { line-height: 1.6; }
+
+  a {
+    border-bottom: 1px solid transparent;
+    transition: border-bottom-color 0.2s ease;
+
+    &, &:hover { text-decoration: none; }
+    &:hover { border-bottom-color: var(--global-link-color); }
+  }
+}
+
+.author__urls a:hover,
+.page__footer a:hover {
+  text-decoration: none;
+}
+
+.page__footer {
+  position: absolute;
+  bottom: 0;
+
+  footer { padding-inline: 2em; }
+}
